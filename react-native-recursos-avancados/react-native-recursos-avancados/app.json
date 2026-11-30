@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Recursos Avancados",
+    "slug": "react-native-recursos-avancados",
+    "scheme": "recursosavancados",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Este aplicativo precisa da câmera para tirar fotos e ler QR Codes.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Este aplicativo usa sua localização para mostrar sua posição no mapa."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "eas": {
+        "projectId": "SUBSTITUA_PELO_PROJECT_ID_DO_EAS"
+      }
+    }
+  }
+}
